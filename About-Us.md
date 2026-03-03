@@ -50,43 +50,52 @@ SRM Institute of Science and Technology
 Innovation rarely begins with equations.  
 It begins with imagination.
 
-The following works shaped the mindset behind Aero-Controllers — reinforcing that complex systems can be built, broken, and rebuilt through persistence.
-
 ---
 
-## Aerospace & Engineering
-
-- **Rocketry: The Nambi Effect (2022)**
-- **Soorarai Pottru (2020)**
-- **Simply Fly: The Deccan Air Odyssey (2010)**
-- **F1 (Motorsport Engineering Inspiration)**
-
+## Aerospace & Engineering  
 Stories of engineers and entrepreneurs who refused to accept technical limitations.
 
----
+<div align="center">
 
-## Systems, Simulation & Worldbuilding
+<img src="https://sanjay1712ksk.github.io/Aero-Controllers/posters/rocketry-the-nambi-effect.jpg" width="200" />
+<img src="https://sanjay1712ksk.github.io/Aero-Controllers/posters/soorarai-pottru.jpg" width="200" />
+<img src="https://sanjay1712ksk.github.io/Aero-Controllers/posters/simply-fly-deccan-air-odyssey.jpg" width="200" />
+<img src="https://sanjay1712ksk.github.io/Aero-Controllers/posters/f1-2025.jpg" width="200" />
 
-- **Death Stranding Series (2019 & 2025)**
-- **The Matrix Awakens – Unreal Engine 5 Demo (2021)**
-- **Decima Engine Performance (Guerrilla Games & Kojima Productions)**
-
-Proof that large-scale simulations and complex systems can achieve both realism and elegance.
-
----
-
-## Human + Machine Ambition
-
-- **Top Gun: Maverick (2022)**
-- **Enthiran (2010)**
-- **Mission: Impossible – Dead Reckoning (2023)**
-
-Where engineering meets courage — and technology becomes personal.
+</div>
 
 ---
+
+## Systems, Simulation & Worldbuilding  
+Large-scale simulations and elegant complex systems.
+
+<div align="center">
+
+<img src="https://sanjay1712ksk.github.io/Aero-Controllers/posters/death-stranding-series.jpg" width="200" />
+<img src="https://sanjay1712ksk.github.io/Aero-Controllers/posters/matrix-awakens-ue5.jpg" width="200" />
+<img src="https://sanjay1712ksk.github.io/Aero-Controllers/posters/decima-engine-updated.jpg" width="200" />
+
+</div>
+
+---
+
+## Human + Machine Ambition  
+Where engineering meets courage and technology becomes personal.
+
+<div align="center">
+
+<img src="https://sanjay1712ksk.github.io/Aero-Controllers/posters/top-gun-maverick-2022.jpg" width="200" />
+<img src="https://sanjay1712ksk.github.io/Aero-Controllers/posters/enthiran-2010.jpg" width="200" />
+<img src="https://sanjay1712ksk.github.io/Aero-Controllers/posters/mission-impossible-dead-reckoning-2023.jpg" width="200" />
+
+</div>
+
+---
+
+## Final Note
 
 > Hard problems are not barriers.  
-> They are invitations.
-
-We don’t build by watching.  
-We build by trying.
+> They are invitations.  
+>
+> We don’t build by watching.  
+> We build by trying.
